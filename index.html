@@ -3,42 +3,131 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KitEmploi Togo - Décroche ton emploi au Togo</title>
+    <title>KitEmploi Togo - Ebooks pour trouver un emploi au Togo</title>
     <style>
-        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f4f4; color: #333; }
-        header { background: linear-gradient(to right, #007bff, #00c851); color: white; padding: 2rem; text-align: center; }
-        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
-        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
-        .ebook { background: white; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); padding: 20px; text-align: center; }
-        .pack { background: #fff3cd; border: 2px solid #ffc107; }
-        button { background: #28a745; color: white; border: none; padding: 12px 24px; border-radius: 5px; cursor: pointer; font-size: 1.1rem; }
-        button:hover { background: #218838; }
-        .whatsapp-btn { background: #25D366; }
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+        body { font-family: 'Poppins', Arial, sans-serif; margin: 0; padding: 0; background: #f8f9fa; color: #333; line-height: 1.6; }
+        header { background: linear-gradient(135deg, #007bff, #00c851); color: white; padding: 3rem 1rem; text-align: center; }
+        header h1 { margin: 0; font-size: 2.8rem; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 2rem 1rem; }
+        .hero { text-align: center; margin-bottom: 3rem; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+        .card { background: white; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); overflow: hidden; transition: transform 0.3s; }
+        .card:hover { transform: translateY(-10px); }
+        .card-header { padding: 1.5rem; background: #f8f9fa; text-align: center; }
+        .price { font-size: 2rem; font-weight: bold; color: #28a745; }
+        button { background: #25D366; color: white; border: none; padding: 15px 30px; border-radius: 50px; cursor: pointer; font-size: 1.1rem; font-weight: 600; width: 100%; margin-top: 15px; }
+        button:hover { background: #1da851; }
+        .pack { border: 3px solid #ffc107; background: linear-gradient(white, #fff3cd); }
+        .section { margin: 4rem 0; }
+        .testimonials { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        footer { background: #333; color: white; text-align: center; padding: 2rem; }
+        .whatsapp { background: #25D366 !important; }
     </style>
 </head>
 <body>
     <header>
         <h1>KitEmploi Togo</h1>
-        <p>🇹🇬 Conçu pour les chercheurs d'emploi togolais</p>
+        <p style="font-size:1.4rem;">🇹🇬 Conçu pour les chercheurs d'emploi togolais</p>
         <h2>Décroche ton emploi au Togo avec les bons outils</h2>
+        <a href="https://wa.me/22897136787?text=Bonjour%2C%20je%20veux%20commander%20le%20KitEmploi" target="_blank" style="display:inline-block; margin-top:20px;">
+            <button class="whatsapp" style="font-size:1.3rem; padding:18px 40px;">📲 Commander via WhatsApp</button>
+        </a>
     </header>
+
     <div class="container">
-        <p style="text-align:center; font-size:1.2rem;">4 ebooks pratiques pour rédiger un CV gagnant, une lettre convaincante, réussir ton entretien et trouver les meilleures opportunités.</p>
-        
-        <div style="text-align:center; margin:20px 0;">
-            <a href="https://wa.me/22897136787" target="_blank"><button class="whatsapp-btn">📲 Commander via WhatsApp</button></a>
+        <div class="hero">
+            <p style="font-size:1.3rem; max-width:800px; margin:0 auto;">4 ebooks complets • 200+ Pages • Livraison instantanée sur WhatsApp • 100% adapté au marché togolais</p>
         </div>
 
-        <h2>📚 Notre catalogue</h2>
+        <h2 class="section">📚 Les 4 ebooks du Kit Emploi Togo</h2>
         <div class="product-grid">
-            <!-- Ebooks will be added -->
+            <div class="card">
+                <div class="card-header">
+                    <h3>📄 Mon CV Gagnant</h3>
+                    <p>Structure parfaite, modèles, checklist</p>
+                </div>
+                <div style="padding:20px;">
+                    <p class="price">1 000 FCFA</p>
+                    <a href="https://wa.me/22897136787?text=Je%20veux%20Mon%20CV%20Gagnant" target="_blank"><button>Commander</button></a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h3>✉️ La Lettre qui Convainc</h3>
+                    <p>Méthode AIDA, 4 modèles par secteur</p>
+                </div>
+                <div style="padding:20px;">
+                    <p class="price">1 000 FCFA</p>
+                    <a href="https://wa.me/22897136787?text=Je%20veux%20La%20Lettre%20qui%20Convainc" target="_blank"><button>Commander</button></a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h3>🎤 Réussir son Entretien</h3>
+                    <p>30 questions, réponses modèles, conseils Togo</p>
+                </div>
+                <div style="padding:20px;">
+                    <p class="price">1 000 FCFA</p>
+                    <a href="https://wa.me/22897136787?text=Je%20veux%20R%C3%A9ussir%20son%20Entretien" target="_blank"><button>Commander</button></a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h3>🔍 Trouver un Emploi au Togo</h3>
+                    <p>Plateformes, réseau, LinkedIn, plan d'action</p>
+                </div>
+                <div style="padding:20px;">
+                    <p class="price">1 000 FCFA</p>
+                    <a href="https://wa.me/22897136787?text=Je%20veux%20Trouver%20un%20Emploi%20au%20Togo" target="_blank"><button>Commander</button></a>
+                </div>
+            </div>
         </div>
 
-        <div class="ebook pack" style="margin-top:30px;">
-            <h2>⭐ Meilleure offre - Pack Complet</h2>
-            <p>3 000 FCFA au lieu de 4 000</p>
-            <a href="https://wa.me/22897136787"><button>Commander le pack</button></a>
+        <div class="card pack" style="margin: 40px auto; max-width: 700px; text-align:center;">
+            <div style="padding:30px;">
+                <h2>🎒 Pack Complet — Les 4 Ebooks</h2>
+                <p style="font-size:2.2rem; color:#28a745; margin:10px 0;">3 000 FCFA <span style="font-size:1rem; text-decoration:line-through; color:#999;">au lieu de 4 000 FCFA</span></p>
+                <a href="https://wa.me/22897136787?text=Je%20veux%20le%20Pack%20Complet" target="_blank"><button style="font-size:1.4rem; padding:20px;">Commander le Pack Complet</button></a>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>⚡ Comment ça marche ?</h2>
+            <ol style="font-size:1.2rem;">
+                <li>Tu choisis ton ebook ou le pack</li>
+                <li>Tu commandes via WhatsApp</li>
+                <li>Tu paies par Mobile Money (Flooz, T-Money) ou espèces à Lomé</li>
+                <li>Tu reçois ton PDF instantanément</li>
+            </ol>
+        </div>
+
+        <div class="section">
+            <h2>✅ Pourquoi Kit Emploi Togo ?</h2>
+            <ul style="font-size:1.1rem;">
+                <li>🎯 Adapté au marché togolais</li>
+                <li>📱 Livraison instantanée</li>
+                <li>💰 Prix accessible</li>
+                <li>⚡ Contenu pratique et actionnable</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>💬 Témoignages</h2>
+            <div class="testimonials">
+                <div class="card"><p>« Grâce à l'ebook CV, j'ai eu 3 entretiens en 2 semaines ! »<br><strong>Kodjo A., Lomé</strong></p></div>
+                <div class="card"><p>« Préparé grâce à l'ebook entretien. J'ai été pris au premier essai ! »<br><strong>Abla M., Banque</strong></p></div>
+                <div class="card"><p>« Le pack complet a changé ma recherche. Merci ! »<br><strong>Yawa T., ONG</strong></p></div>
+            </div>
         </div>
     </div>
+
+    <footer>
+        <p>KitEmploi Togo © 2026 • WhatsApp : +228 97 13 67 87</p>
+        <p><a href="https://github.com/kokougkodjo-maker/kitemploi-togo" style="color:#ddd;">Site hébergé sur GitHub</a></p>
+    </footer>
 </body>
 </html>
